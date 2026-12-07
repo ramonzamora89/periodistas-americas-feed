@@ -1,7 +1,887 @@
 {
- "generated_at": "2026-12-06T17:51:56.460665+00:00",
- "count": 295,
+ "generated_at": "2026-12-07T02:32:11.131442+00:00",
+ "count": 284,
  "items": [
+  {
+   "id": "3273d58a50273e06",
+   "title": "Federal Court delivers ruling after Jacinta Price sued for defamation | news.com.au",
+   "link": "https://www.news.com.au/national/courts-law/federal-court-delivers-ruling-after-jacinta-price-sued-for-defamation/news-story/56e23f0b006f5a46b0511fa3f3acbd3f",
+   "published": "2026-12-07T00:36:49+00:00",
+   "summary": "Northern Territory senator Jacinta Nampijinpa Price has lost in court after being sued for defamation.",
+   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
+   "source_id": "alert_en_legal",
+   "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "52c7a0e5b5798c31",
+   "title": "Simpatizantes del partido Podemos Perú agreden a periodistas de El Tiempo y La Hora",
+   "link": "https://eltiempo.pe/local/simpatizantes-del-partido-podemos-peru-agreden-a-periodistas-de-el-tiempo-y-la-hora/",
+   "published": "2026-12-07T00:33:11+00:00",
+   "summary": "Tres periodistas denuncian agresión, retención y sustracción de equipos ... Los afectados son Liang Ramos, de Diario El Tiempo, una periodista de Diario ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "edc08cbc323f4f71",
+   "title": "PGR investiga al FBI - El Economista",
+   "link": "https://www.eleconomista.com.mx/opinion/pgr-investiga-fbi-20261206-847561.html",
+   "published": "2026-12-07T00:28:40+00:00",
+   "summary": "Todo, explicó la Fiscal General de la República, por el reportaje del periodista Luis Chaparro quien afirmó que el FBI secuestró a “mayo” Zambada y ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "5f4e7ed064bf149e",
+   "title": "Detenido el narcotraficante español Sito Miñanco en operación con 5 toneladas de cocaína",
+   "link": "https://proceso.hn/detenido-el-narcotraficante-espanol-sito-minanco-en-operacion-con-5-toneladas-de-cocaina/",
+   "published": "2026-12-07T00:26:26+00:00",
+   "summary": "Madrid/Santiago de Compostela – El narcotraficante español José Ramón Prado Bugallo, conocido como Sito Miñanco, y otra decena de personas fueron ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "2cad7a7884582d4c",
+   "title": "Tras discusión por una fogata: Hombre fue detenido por el homicidio de su abuela de 72 ...",
+   "link": "https://www.lacuarta.com/chile/noticia/tras-discusion-por-una-fogata-hombre-fue-detenido-por-el-homicidio-de-su-abuela-de-72-anos-en-renca/",
+   "published": "2026-12-07T00:05:06+00:00",
+   "summary": "Según los antecedentes preliminares, el sujeto de 27 años inició una discusión con la adulta mayor y la golpeó.",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "b2b3f0d9bcb91db5",
+   "title": "Olga Wornat y El Mochaorejas: una investigación que la periodista todavía no logra dejar atrás",
+   "link": "https://oem.com.mx/eloccidental/cultura/olga-wornat-y-el-mochaorejas-una-investigacion-que-la-periodista-todavia-no-logra-dejar-atras-33478589",
+   "published": "2026-12-06T23:57:42+00:00",
+   "summary": "La investigación la llevó a conocer episodios profundamente dolorosos, entre ellos el secuestro de un niño durante su cumpleaños. El menor llegó a ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "f66d100db5073bd2",
+   "title": "Sito Miñanco vuelve a ser detenido casi nueve años después de su caída en Algeciras",
+   "link": "https://www.europasur.es/algeciras/detenido-sito-minanco-macrooperacion-trafico-cocaina-cambados_0_2008676454.html",
+   "published": "2026-12-06T23:46:46+00:00",
+   "summary": "El histórico narcotraficante gallego fue arrestado este domingo en una macrooperación en Pontevedra que se ha saldado con seis toneladas de ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "16dc752cea0b517d",
+   "title": "El comisionado denunciado por abuso sexual contra una menor ya tenía otra ... - Vision Santiagueña",
+   "link": "https://visionsantiago.com/el-comisionado-denunciado-por-abuso-sexual-contra-una-menor-ya-tenia-otra-denuncia-por-una-ocupacion-armada-nunca-fue-detenido/",
+   "published": "2026-12-06T23:24:45+00:00",
+   "summary": "El comisionado denunciado por abuso sexual contra una menor ya tenía otra denuncia por una ocupación armada: nunca fue detenido ... arrestado dos días ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "aff869d65afd55dd",
+   "title": "Detienen al histórico narcotraficante Sito Miñanco en una macrooperación policial en Galicia",
+   "link": "https://www.elnacional.cat/es/sociedad/detienen-historico-narcotraficante-sito-minanco-en-macrooperacion-policial-en-galicia_1736616_102.html",
+   "published": "2026-12-06T23:10:33+00:00",
+   "summary": "El histórico narcotraficante José Ramón Prado Bugallo, conocido como Sito Miñanco, ha sido detenido ... periodista Nacho Carretero publicara el ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "c069b5201c6a2383",
+   "title": "Bronca bajo el cartel «¡No a la censura!» en La Séptima: Alba Carrillo humilla a la ... - La Bandera",
+   "link": "https://labandera.es/bronca-bajo-el-cartel-no-a-la-censura-en-la-septima-alba-carrillo-humilla-a-la-periodista-gema-fernandez/",
+   "published": "2026-12-06T23:04:21+00:00",
+   "summary": "La periodista malagueña reprochó a la presentadora exmodelo Alba de Fuera de control una broma sobre quién seguiría vivo en una dictadura.",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "94f4301099bd503a",
+   "title": "“ESCRITOR”, DE PAULA DE LUQUE - Diario La Mañana",
+   "link": "https://www.xn--lamaanaonline-lkb.com.ar/noticia/109290/escritor-de-paula-de-luque/",
+   "published": "2026-12-06T23:00:35+00:00",
+   "summary": "... periodista rionegrino. La historia se ve en ... periodista de apellido Rossi, quien fue detenido y torturado por la Revolución Libertadora.",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "1328da58bfb549c9",
+   "title": "Disparó a carabinero en una comisaría y escapó: buscan a detenido que robó un vehículo ...",
+   "link": "https://www.adnradio.cl/2026/12/06/disparo-a-carabinero-en-una-comisaria-y-escapo-buscan-a-detenido-que-robo-un-vehiculo-en-la-serena/",
+   "published": "2026-12-06T22:37:41+00:00",
+   "summary": "El funcionario resultó sin lesiones de consideración gracias a su chaleco antibalas, mientras la seremi de Seguridad anunció una querella criminal ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+     "link": "https://www.adnradio.cl/2026/12/06/disparo-a-carabinero-en-una-comisaria-y-escapo-buscan-a-detenido-que-robo-un-vehiculo-en-la-serena/"
+    }
+   ]
+  },
+  {
+   "id": "9697748182b0e588",
+   "title": "Juez ordena nueva audiencia de fianza para cubano detenido por ICE que espera su ...",
+   "link": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208933-s27061-nid347548-juez-ordena-nueva-audiencia-fianza-cubano-detenido",
+   "published": "2026-12-06T22:24:46+00:00",
+   "summary": "El 23 de mayo de 2026 fue arrestado por las autoridades locales por ... Equipo de periodistas comprometidos con informar sobre la actualidad cubana y ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "3d3290152d6f0029",
+   "title": "Condenan en Argelia a periodista que calificó a las mezquitas como un 'peligro para los niños'",
+   "link": "https://www.teleamazonas.com/actualidad/noticias/internacional/condenan-argelia-periodista-califico-mezquitas-peligro-ninos-135146/",
+   "published": "2026-12-06T22:07:20+00:00",
+   "summary": "La editora Hadda Hazem fue sentenciada a un año de prisión en Argel este domingo 6 de diciembre de 2026, pero seguirá libre durante la apelación.",
+   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+   "source_id": "alert_es_demanda",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "03653e6b49a83aa7",
+   "title": "Nieto de 27 años es detenido por muerte de su abuela tras agredirla en Renca",
+   "link": "https://estapasando.cl/nacional/nieto-de-27-anos-es-detenido-por-muerte-de-su-abuela-tras-agredirla-en-renca/",
+   "published": "2026-12-06T22:03:46+00:00",
+   "summary": "Una mujer de 72 años murió luego de sufrir una caída y golpearse la cabeza durante una agresión ocurrida en la comuna de Renca.",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "1e62b64bc43ea01e",
+   "title": "Carlos Elordi, periodista clave en la Transición de la dictadura a la democracia - EL PAÍS",
+   "link": "https://elpais.com/comunicacion/2026-12-06/carlos-elordi-periodista-clave-en-la-transicion-de-la-dictadura-a-la-democracia.html",
+   "published": "2026-12-06T21:56:45+00:00",
+   "summary": "Por sus actividades políticas resultaría detenido en varias ocasiones, como recuerda Fernando Nolla: “En una caída, [una redada policial], Carlos ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+     "link": "https://elpais.com/comunicacion/2026-12-06/carlos-elordi-periodista-clave-en-la-transicion-de-la-dictadura-a-la-democracia.html"
+    }
+   ]
+  },
+  {
+   "id": "4026ae2fa1dcddec",
+   "title": "Ministro de la Corte propondrá validar reforma sobre reservar información de inteligencia",
+   "link": "https://amp.milenio.com/politica/ministro-corte-propondra-validar-reforma-sobre-reservar-informacion",
+   "published": "2026-12-06T21:56:22+00:00",
+   "summary": "La modificación al artículo 51 del estatuto se publicó el 16 de julio de 2025 y la impugnó un periodista.",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "97aa204a3b347b72",
+   "title": "Jesús fue atacado a balazos en una vivienda del sector poniente de Guasave",
+   "link": "https://lineadirectaportal.com/policiaca/jesus-fue-atacado-a-balazos-en-una-vivienda-del-sector-poniente-de-guasave-2026-12-06__1748963",
+   "published": "2026-12-06T21:53:41+00:00",
+   "summary": "La víctima recibió al menos tres heridas de balas y se reporta grave su estado de salud.",
+   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
+   "source_id": "alert_es_reportero",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "d6434354b75232f6",
+   "title": "Un efectivo murió cuando iba a trabajar y el conductor que lo atropelló escapó - Que Pasa Salta",
+   "link": "https://www.quepasasalta.com.ar/policiales/policia-murio-atropellado-cuando-iba-trabajar/",
+   "published": "2026-12-06T21:51:14+00:00",
+   "summary": "Las cámaras de seguridad fueron claves para localizar el vehículo involucrado y hay un hombre detenido. Victoria Alvarez. Periodista y redactora de ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "c8af4eb45e4ba527",
+   "title": "Excandidato a la Alcaldía de Santa Marta apareció 39 días después de haber desaparecido",
+   "link": "https://www.semana.com/nacion/barranquilla/articulo/excandidato-a-la-alcaldia-de-santa-marta-aparecio-39-dias-despues-de-haber-desaparecido-dijo-que-fue-secuestrado/202651/",
+   "published": "2026-12-06T21:36:53+00:00",
+   "summary": "Excandidato a la Alcaldía de Santa Marta apareció 39 días después de haber desaparecido: dijo que fue secuestrado ... periodista que se metió con él: “ ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "fd81d65b4f1ebbd8",
+   "title": "Detenido un joven de 22 años por el presunto asesinato del encargado del restaurante La ...",
+   "link": "https://www.notimerica.com/politica/noticia-detenido-joven-22-anos-presunto-asesinato-encargado-restaurante-ventana-santander-20261206102234.html",
+   "published": "2026-12-06T21:26:05+00:00",
+   "summary": "La Policía Local de Santander ha detenido a un joven de 22 años como presunto autor de la muerte del...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "8c0ec6703acceb27",
+   "title": "Detenido Sito Miñanco, acusado de introducir miles de kilos de cocaína en Galicia",
+   "link": "https://www.huffingtonpost.es/sociedad/detenido-sito-minanco-acusado-introducir-miles-kilos-cocaina-galicia-f202612.html",
+   "published": "2026-12-06T21:18:26+00:00",
+   "summary": "La operación policial se ha saldado con alrededor de una decena de detenidos y la localización de un importante alijo en Cambados.",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "1db847c52555baf2",
+   "title": "Muere Carlos Elordi, periodista y padre de Carlos E. Cué, de El País - lavozdelsur.es",
+   "link": "https://www.lavozdelsur.es/comunicacion/muere-carlos-elordi-periodista-y-padre-de-carlos-e-cue-de-el-pais.html",
+   "published": "2026-12-06T21:06:08+00:00",
+   "summary": "El periodista trabajó en medios como Triunfo, La Calle, La Repubblica, la Cadena SER, El País, El Periódico de Catalunya y elDiario.es.",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "2ea7a17d282b6e32",
+   "title": "Extraditan desde Chile a venezolano investigado por el asesinato del periodista peruano ...",
+   "link": "https://primeraedicioncol.com/extraditan-desde-chile-a-venezolano-investigado-por-el-asesinato-del-periodista-peruano-gaston-medina/",
+   "published": "2026-12-06T21:00:44+00:00",
+   "summary": "Capturado en Santiago de Chile. Pérez Jiménez había sido detenido el 26 de marzo de 2026 en la comuna de Maipú, en Santiago de Chile, durante un ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "fe53c3b4d89ddbe5",
+   "title": "¿Se pierde la final? Filtran agresión verbal de Rodolfo Rotondi al cuarto árbitro",
+   "link": "https://vamoscruzazul.bolavip.com/noticias/se-pierde-la-final-filtran-agresion-verbal-de-rodolfo-rotondi-al-cuarto-arbitro-aUokG7W1Zjnd",
+   "published": "2026-12-06T20:57:48+00:00",
+   "summary": "El mediocampista argentino fue elegido como el MVP de la vuelta de la semifinal contra el Toluca.",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "17ee59cef2fbd072",
+   "title": "Liliana Caruso, una periodista que nunca bajó los brazos: \"El humor me salvó en momentos difíciles\"",
+   "link": "https://www.cronica.com.ar/diarioshow/entrevistas/liliana-caruso-una-periodista-que-nunca-bajo-los-brazos-el-humor-me-salvo-en-momentos-dificiles/",
+   "published": "2026-12-06T20:46:05+00:00",
+   "summary": "EXCLUSIVO. En DiarioShow.com, la conductora de \"Último momento\" en Crónica TV revela parte de su intimidad. Con larga trayectoria en el periodismo ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "2281459dba304c3b",
+   "title": "Capturan a un supuesto miembro del Cartel del Diablo en El Porvenir - LaPrensa.hn",
+   "link": "https://www.laprensa.hn/sucesos/honduras-capturan-supuesto-miembro-cartel-del-diablo-FM32852326",
+   "published": "2026-12-06T20:44:57+00:00",
+   "summary": "El detenido fue presentado por autoridades policiales en Tegucigalpa. ... arrestado Bairon Alexander Barahona, de 29 años. A la Tolva envían a ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "a064ced980f750f3",
+   "title": "Plomazos apagan la fiesta en La Vieja Habana de Ecatepec, ¿qué se sabe del ataque armado?",
+   "link": "https://www.elgrafico.mx/la-roja/2026/12/06/plomazos-apagan-la-fiesta-en-la-vieja-habana-de-ecatepec-que-se-sabe-del-ataque-armado/?outputType=amp",
+   "published": "2026-12-06T20:44:52+00:00",
+   "summary": "Reportero en El GráficoVer perfil. La violencia volvió a hacerse ... atacado a balazos. De acuerdo con los primeros reportes de medios ...",
+   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
+   "source_id": "alert_es_reportero",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "382fc589f6418a37",
+   "title": "La FGR niega que investigue al FBI por detención de “El Mayo” Zambada - Infobae",
+   "link": "https://www.infobae.com/mexico/2026/12/06/la-fgr-niega-que-investigue-al-fbi-por-detencion-de-el-mayo-zambada-dice-que-son-indagatorias-contra-personas-y-hechos/",
+   "published": "2026-12-06T20:40:05+00:00",
+   "summary": "... secuestro de una persona cuando se entregó a las autoridades estadounidenses. ... En octubre pasado, el periodista Ioan Grillo publicó la ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "df7205ba90496e88",
+   "title": "Detienen en Mazatlán, Sinaloa, a José Alberto “N”, alias “El General”, presunto jefe ...",
+   "link": "https://cachoperiodista.com/detienen-mazatlan-sinaloa-jose-alberto-n-el-general-los-chapitos/",
+   "published": "2026-12-06T20:25:06+00:00",
+   "summary": "El detenido es señalado como operador logístico de una estructura ... logo color blanco cacho periodista.webp. Contacto. comercializacion ...",
+   "source": "Google Alert: periodista detenido/a (ES)",
+   "source_id": "alert_es_detenido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "ae02efbc84b749e2",
+   "title": "Luis García advierte baja en rol crítico de periodistas se erige en una amenaza para los ...",
+   "link": "https://eldia.com.do/luis-garcia-advierte-baja-en-rol-critico-de-periodistas-se-erige-en-una-amenaza-para-los-valores-democraticos/",
+   "published": "2026-12-06T20:05:22+00:00",
+   "summary": "El periodista Luis García advirtió que la disminución del rol de contrapeso que en la actual coyuntura se verifica en buena parte de los ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "9dee5febad6b9baa",
+   "title": "Muere el periodista Carlos Elordi a los 79 años y su hijo, Carlos E. Cué, le dedica un ...",
+   "link": "https://www.huffingtonpost.es/life/cultura/muere-periodista-carlos-elordi-79nos-hijo-carlos-e-cue-le-dedica-emotivo-mensaje-gracias-papa-f202612.html",
+   "published": "2026-12-06T20:04:08+00:00",
+   "summary": "... periodista de la Cadena SER y elDiario.es. Su hijo, Carlos E. Cué ... exilio en 1976. El encuentro tuvo lugar en un piso de Madrid, cuando el ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista exiliado (ES)",
+     "link": "https://www.huffingtonpost.es/life/cultura/muere-periodista-carlos-elordi-79nos-hijo-carlos-e-cue-le-dedica-emotivo-mensaje-gracias-papa-f202612.html?outputType=amp"
+    }
+   ]
+  },
+  {
+   "id": "cf27f122e5284528",
+   "title": "Nuevo ataque contra dragoneante del Inpec en Barranquilla - Noticias Caracol",
+   "link": "https://www.noticiascaracol.com/colombia/nuevo-ataque-contra-dragoneante-del-inpec-en-barranquilla-le-dispararon-mientras-iba-en-su-vehiculo-rg10",
+   "published": "2026-12-06T20:03:35+00:00",
+   "summary": "Un dragoneante fue atacado a disparos cuando se movilizaba en su vehículo particular por el sector de la vía Cordialidad, en inmediaciones del puente ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "42037305b77da24a",
+   "title": "Detenidos por la agresión a trabajadoras de la Zona Azul quedaron libres tras pagar USD 2 200",
+   "link": "https://www.ecuavisa.com/quito/agresor-trabajadora-zona-azul-libre-conciliacion-20261206-0013.html",
+   "published": "2026-12-06T19:57:03+00:00",
+   "summary": "El Municipio de Quito activó medidas de protección para las afectadas. Un juez archivó la causa tras la conciliación y el pago acordado con las ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "48a2c235c14f381b",
+   "title": "cerrada 1 - El Pais Vallenato",
+   "link": "https://www.elpaisvallenato.com/alcalde-de-pueblo-bello-clausuro-la-emisora-cafetal-stereo-propiedad-del-periodista-agresor/cerrada-1/",
+   "published": "2026-12-06T19:37:09+00:00",
+   "summary": "Edmundo González Urrutia regresó a Venezuela tras dos años de exilio 4 de diciembre de 2026. Colombia activa reducción preventiva de voltaje para ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "fe02ccc757d6691b",
+   "title": "Solicitan prisión preventiva contra profesor de ballet imputado por agresión sexual",
+   "link": "https://www.diariolibre.com/actualidad/justicia/2026/12/06/solicitan-prision-a-profesor-de-ballet-imputado-por-agresion-sexual/3741558",
+   "published": "2026-12-06T19:29:59+00:00",
+   "summary": "... agresión sexual agravada en perjuicio de varias estudiantes de ... Joven periodista con experiencia en temas políticos, económicos y culturales.",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "a5ccbd9fbd37e5c0",
+   "title": "VIDEO. Un hombre fue asesinado a balazos en un restaurante de Ecatepec",
+   "link": "https://afondoedomex.com/video-un-hombre-fue-asesinado-a-balazos-en-un-restaurante-de-ecatepec/",
+   "published": "2026-12-06T19:25:54+00:00",
+   "summary": "Autor Raúl Hernández Reportero Afondo. Más notas de Raúl Hernández. Un hombre murió tras ser atacado a balazos en el estacionamiento del restaurante ...",
+   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
+   "source_id": "alert_es_reportero",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "8d2072a6a5298408",
+   "title": "Ica: extraditan desde Chile al presunto implicado en asesinato del periodista Gastón Medina",
+   "link": "https://diariocorreo.pe/edicion/ica/ica-extraditan-desde-chile-al-presunto-implicado-en-asesinato-del-periodista-gaston-medina-noticia/",
+   "published": "2026-12-06T19:25:39+00:00",
+   "summary": "... periodista, propietario de Cadena Sur, quien fue atacado el 20 de enero de 2025 frente a su vivienda, en la urbanización San Isidro, en la ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "bd236c83601369cc",
+   "title": "Advierte director de la CIA a funcionarios cubanos que podrían correr la misma suerte que Maduro",
+   "link": "https://lajornadasanluis.com.mx/advierte-director-de-la-cia-a-funcionarios-cubanos-que-podrian-correr-la-misma-suerte-que-maduro/",
+   "published": "2026-12-06T19:22:34+00:00",
+   "summary": "... secuestrado por fuerzas estadunidenses en enero. La advertencia fue revelada por Ratcliffe el pasado sábado, durante una entrevista con el periodista ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "f5b479efdda821d1",
+   "title": "Melissa Martínez destapó que tiene una denuncia por acoso, pero el caso no avanza",
+   "link": "https://flipr.com.ar/nacionales/ultimo-momento/infobae/melissa-martinez-destapo-que-tiene-una-denuncia-por-acoso-pero-el-caso-no-avanza-los-asuntos-de-mujeres-deberian-tener-una-velocidad-distinta/",
+   "published": "2026-12-06T19:19:22+00:00",
+   "summary": "(@Melissamartineza/Instagram) 06 Dic, 2026 01:03 p. m. EST La periodista ... censura en Cuba · Infobae · Último momento; 27/11 | 21:38. Cientos ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "7f9ec655cc2c5bc4",
+   "title": "Fallece el periodista y analista político Carlos Elordi - infoperiodistas",
+   "link": "https://diario.infoperiodistas.info/fallece-el-periodista-y-analista-politico-carlos-elordi/",
+   "published": "2026-12-06T19:14:04+00:00",
+   "summary": "El periodista desarrolló una extensa trayectoria profesional en ... El Foro Eurolatinoamericano de Comunicación analizará la censura, el ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista exiliado (ES)",
+     "link": "https://diario.infoperiodistas.info/fallece-el-periodista-y-analista-politico-carlos-elordi/"
+    }
+   ]
+  },
+  {
+   "id": "79549ebc6188b800",
+   "title": "Elliott Abrams advierte que postergar las elecciones en Venezuela más allá de 2027 sería",
+   "link": "https://albertonews.com/nacionales/elliott-abrams-advierte-que-postergar-las-elecciones-en-venezuela-mas-alla-de-2027-seria-una-gran-victoria-para-delcy-rodriguez/",
+   "published": "2026-12-06T18:58:29+00:00",
+   "summary": "AlbertoNews - Periodismo sin censura. No Result. View All Result ... periodista Jorge Agobian, difundida este domingo. El diplomático, quien ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "0e106977bf750db1",
+   "title": "Dramático episodio con Evelyn von Brocke: un vecino la amenazó de muerte ... - Aire de Santa Fe",
+   "link": "https://www.airedesantafe.com.ar/espectaculos/dramatico-episodio-evelyn-von-brocke-un-vecino-la-amenazo-muerte-un-machete-y-termino-detenido-n678981",
+   "published": "2026-12-06T18:52:27+00:00",
+   "summary": "La periodista denunció al hombre tras un ataque en el frente de su casa en un barrio privado de San Fernando.",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "e999bf924735832c",
+   "title": "El calendario de Feijóo: acuerdo de programa con Vox antes del 26 de diciembre y posible ...",
+   "link": "https://elpais.com/videos/2026-12-06/el-calendario-de-feijoo-acuerdo-de-programa-con-vox-antes-del-26-de-diciembre-y-posible-investidura-despues-de-reyes.html",
+   "published": "2026-12-06T18:45:55+00:00",
+   "summary": "Lo más visto · La Fiscalía del Supremo pide archivar la querella por ... Escuela de Periodismo · EL PAÍS +. Si quieres apoyar la elaboración de ...",
+   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+   "source_id": "alert_es_demanda",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "2240ee5de2f143e5",
+   "title": "BBC in Texas as Fort Hood killer executed",
+   "link": "https://www.bbc.com/news/videos/cwm2mrdnpjv8o",
+   "published": "2026-12-06T18:38:51+00:00",
+   "summary": "Latin America · Middle East · In Pictures · BBC InDepth · BBC Verify · Sport ... Right, BBC journalist. One year on from Bondi Beach shooting, Australia ...",
+   "source": "Google Alert: journalist detained/arrested (EN)",
+   "source_id": "alert_en_detained",
+   "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "f34defc00f569c8f",
+   "title": "La Marea Mexicana comienza a llegar al Ángel al grito de \"¡Fuera Morena!\" ¬ EN VIVO",
+   "link": "https://www.sinembargo.mx/4915737/la-marea-mexicana-se-prepara-para-marchar-por-las-pluris-y-contra-el-ine-en-vivo/",
+   "published": "2026-12-06T18:29:15+00:00",
+   "summary": "Montserrat Antúnez. Periodista. Comprometida con comunicar temas sobre acceso a la justicia, conflicto de interés y derechos humanos. Conductora del ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "c57d26795cad1e69",
+   "title": "Reunión familiar - MUNDIARIO",
+   "link": "https://www.mundiario.com/humor/reunion-familiar/20261206191701457011.amp.html",
+   "published": "2026-12-06T18:22:42+00:00",
+   "summary": "Periodista. 06 de diciembre de 2026 (19 ... ¡Mundo! Contra la censura de la libertad de expresión ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "2c56aa21bf960867",
+   "title": "Arrestan al nieto de Alicia Alonso en República Dominicana por presunta agresión sexual ...",
+   "link": "https://www.periodicocubano.com/arrestan-al-nieto-de-alicia-alonso-en-republica-dominicana-por-presunta-agresion-sexual-contra-menores/",
+   "published": "2026-12-06T18:15:47+00:00",
+   "summary": "El periodista dominicano Hansel García reveló la detención durante el programa Esto No es Radio, donde difundió imágenes del operativo policial.",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista agredido/atacado (ES)",
+     "link": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347537-detienen-republica-dominicana-al-nieto-alicia-alonso"
+    }
+   ]
+  },
+  {
+   "id": "f5a3dad1c9143cc2",
+   "title": "Así reaparece el periodista cubano Julio Acanda - Cubita NOW",
+   "link": "https://noticias.cubitanow.com/as-reaparece-el-periodista-cubano-julio-acanda",
+   "published": "2026-12-06T18:15:02+00:00",
+   "summary": "La plataforma digital Suena Cuba compartió imágenes recientes del reportero junto a un mensaje que detalla su situación actual: «Reaparece Julio ...",
+   "source": "Google Alert: periodista agredido/atacado (ES)",
+   "source_id": "alert_es_agredido",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista exiliado (ES)",
+     "link": "https://noticias.cubitanow.com/as-reaparece-el-periodista-cubano-julio-acanda"
+    }
+   ]
+  },
+  {
+   "id": "2956223cf873274c",
+   "title": "Condenada a un año de cárcel y multa una periodista tras criticar una iniciativa religiosa ...",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/condenada-a-un-ano-de-carcel-y-multa-una-periodista-tras-criticar-una-iniciativa-religiosa-para-jovenes/",
+   "published": "2026-12-06T17:56:22+00:00",
+   "summary": "... difamación tras criticar la iniciativa Hombres del Amanecer, que anima a los niños a ir a las mezquitas a realizar la oración del amanecer. Los ...",
+   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+   "source_id": "alert_es_demanda",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
   {
    "id": "d86f20005c9ee33a",
    "title": "Carlos Elordi: una luz sobre el periodismo | Comunicación y Medios - EL PAÍS",
@@ -20,13 +900,69 @@
    "also_reported_by": []
   },
   {
-   "id": "1c295a378adbe8a4",
-   "title": "Condenada a un año de cárcel y multa una periodista tras critic - Torrijos Today",
-   "link": "https://torrijostoday.com/internacional/condenada-a-un-ano-de-carcel-y-multa-una-periodista-tras-criticar-una-iniciativa-religiosa-para-jovenes/",
-   "published": "2026-12-06T17:39:24+00:00",
-   "summary": "Un tribunal argelino ha condenado este domingo a la periodista Hadda Hazam a un año de prisión y multa de 200.000 dinares (unos 1.332 euros) por ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
+   "id": "e7ec6455b5880b50",
+   "title": "Dictan prisión preventiva a Raziel “N”, alcalde de Jilotzingo - Cacho Periodista",
+   "link": "https://cachoperiodista.com/dictan-prision-preventiva-raziel-n-jilotzingo-operativo-enjambre/",
+   "published": "2026-12-06T17:39:58+00:00",
+   "summary": "Recientemente la Fiscalía General de Justicia del Estado de México (FGJEM) acusó formalmente a Raziel Eugenio «N» por el delito de secuestro exprés ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "5f4ddbf040ec2569",
+   "title": "Repudian el video de Milei golpeando a periodistas - El Diario del centro del país",
+   "link": "https://www.eldiariocba.com.ar/provinciales/2026/12/6/repudian-el-video-de-milei-golpeando-a-periodistas-144246.html",
+   "published": "2026-12-06T17:36:50+00:00",
+   "summary": "... periodistas críticos con la marcha del gobierno, por constituir ... secuestro de personas”, agrega un comunicado de Rossi. El integrante de ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "bf329e79f865bd62",
+   "title": "El periodista y analista Carlos Elordi muere a los 79 años - Diario de Sevilla",
+   "link": "https://www.diariodesevilla.es/television/periodista-analista-carlos-elordi-muere_0_2008676550.html",
+   "published": "2026-12-06T17:36:11+00:00",
+   "summary": "El colaborador de elDiario.es, voz de la Cadena SER y autor de ensayos sobre la Transición, falleció este domingo rodeado de su familia, ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista exiliado (ES)",
+     "link": "https://www.diariodesevilla.es/television/periodista-analista-carlos-elordi-muere_0_2008676550.amp.html"
+    }
+   ]
+  },
+  {
+   "id": "0b6799d47bcb863d",
+   "title": "FGR se desmarca de investigación contra el FBI por el secuestro de “El Mayo” Zambada",
+   "link": "https://sonorapresente.com/2026/12/fgr-se-desmarca-de-investigacion-contra-el-fbi-por-el-secuestro-de-el-mayo-zambada/",
+   "published": "2026-12-06T17:28:30+00:00",
+   "summary": "Las declaraciones de la fiscal se produjeron a raíz de una investigación del periodista Luis Chaparro, quien obtuvo información en la que el FBI ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -58,9 +994,9 @@
    "title": "Condenado a un año de cárcel y multa un periodista tras criticar una iniciativa religiosa para ...",
    "link": "https://www.europapress.es/internacional/noticia-condenado-ano-carcel-multa-periodista-criticar-iniciativa-religiosa-jovenes-argelia-20261206182332.html",
    "published": "2026-12-06T17:26:09+00:00",
-   "summary": "Un tribunal argelino ha condenado este domingo a la periodista Hadda Hazam a un año de prisión y multa de...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
+   "summary": "Un tribunal argelino ha condenado este domingo a la periodista Hadda Hazam a un año de prisión y multa de ... difamación tras criticar la iniciativa ...",
+   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+   "source_id": "alert_es_demanda",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -68,12 +1004,58 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-     "link": "https://www.europapress.es/internacional/noticia-condenado-ano-carcel-multa-periodista-criticar-iniciativa-religiosa-jovenes-argelia-20261206182332.html"
-    }
-   ]
+   "also_reported_by": []
+  },
+  {
+   "id": "d4309e0a412535bd",
+   "title": "Machado convoy attacked during Venezuela pilgrimage to basilica - Yahoo News UK",
+   "link": "https://uk.news.yahoo.com/machado-convoy-attacked-during-venezuela-164132903.html",
+   "published": "2026-12-06T17:23:57+00:00",
+   "summary": "Venezuelan opposition leader Maria Corina Machado's convoy was attacked by stone-throwing government supporters Saturday as she led hundreds on a ...",
+   "source": "Google Alert: journalist attacked/assaulted (EN)",
+   "source_id": "alert_en_attacked",
+   "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "7f5b6c28101385a9",
+   "title": "Periodistas guanajuatenses enfrentan represión, censura, precarización y violencia: Velio Ortega",
+   "link": "https://notus.com.mx/periodistas-guanajuatenses-enfrentan-represion-censura-precarizacion-y-violencia-velio-ortega/",
+   "published": "2026-12-06T17:00:20+00:00",
+   "summary": "... periodista e historiador Federico Velio Ortega Delgado al comentar el artículo que publicó en “El universo local. Reflexiones desde el periodismo ...",
+   "source": "Google Alert: censura a periodistas (ES)",
+   "source_id": "alert_es_censura",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "32e24befde221d15",
+   "title": "New York march honours Chinese immigrant chef killed in brutal subway attack - BBC",
+   "link": "https://www.bbc.com/news/articles/cr782l5pwg94o",
+   "published": "2026-12-06T16:50:05+00:00",
+   "summary": "Latin America · Middle East · In Pictures · BBC InDepth · BBC Verify · Sport ... Three teenagers, aged 12, 15 and 17, have been arrested and face ...",
+   "source": "Google Alert: journalist detained/arrested (EN)",
+   "source_id": "alert_en_detained",
+   "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
   },
   {
    "id": "b4a9928c0ad5c212",
@@ -84,6 +1066,45 @@
    "source": "Google Alert: journalist murdered / reporter killed (EN)",
    "source_id": "alert_en_murdered",
    "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "82b406f2667bb451",
+   "title": "El tenso cruce entre María O'Donnell y Gabriel Anello por los ataques de Javier Milei al periodismo'",
+   "link": "https://www.lmneuquen.com/pais/el-tenso-cruce-maria-odonnell-y-gabriel-anello-los-ataques-javier-milei-al-periodismo-n1263956",
+   "published": "2026-12-06T16:43:19+00:00",
+   "summary": "La periodista y el relator debatieron en La noche de Mirtha sobre el mensaje presidencial hecho con Inteligencia Artificial. Video.",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista agredido/atacado (ES)",
+     "link": "https://www.lmneuquen.com/pais/el-tenso-cruce-maria-odonnell-y-gabriel-anello-los-ataques-javier-milei-al-periodismo-n1263956"
+    }
+   ]
+  },
+  {
+   "id": "854066ccf30f68d4",
+   "title": "Familias buscadoras levantan plantón tras acuerdos con FGR - Noticias de Yucatán",
+   "link": "https://yucatan.quadratin.com.mx/sucesos/familias-buscadoras-levantan-planton-tras-acuerdos-con-fgr/",
+   "published": "2026-12-06T16:39:17+00:00",
+   "summary": "Vinculan a proceso a El Topo por secuestro del periodista Jaime Barrera. 4 Diciembre 2026, 20:00. Más vistas. Conductores en Mérida ya manejan más ...",
+   "source": "Google Alert: periodista secuestrado/a (ES)",
+   "source_id": "alert_es_secuestrado",
+   "language": "es",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -149,64 +1170,13 @@
    "also_reported_by": []
   },
   {
-   "id": "e7ec6455b5880b50",
-   "title": "Dictan prisión preventiva a Raziel “N”, alcalde de Jilotzingo, detenido en el Operativo Enjambre",
-   "link": "https://cachoperiodista.com/dictan-prision-preventiva-raziel-n-jilotzingo-operativo-enjambre/",
-   "published": "2026-12-06T16:09:55+00:00",
-   "summary": "Una jueza de control del Estado de México dictó prisión preventiva justificada en contra Raziel “N”, alcalde de Jilotzingo, luego de que la ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "03653e6b49a83aa7",
-   "title": "Nieto de 27 años es detenido por muerte de su abuela tras agredirla en Renca",
-   "link": "https://estapasando.cl/nacional/nieto-de-27-anos-es-detenido-por-muerte-de-su-abuela-tras-agredirla-en-renca/",
-   "published": "2026-12-06T16:03:45+00:00",
-   "summary": "Periodista. Renca. Los antecedentes preliminares indican que el episodio ... DETENIDO QUEDÓ A DISPOSICIÓN DE LA JUSTICIA. Respecto de los ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "2e636fd4dab1d0f5",
-   "title": "Marina y SSPC repelen agresión en Concordia, Sinaloa: ocho agresores muertos, dos ...",
-   "link": "https://www.periodismonegro.mx/2026/12/06/marina-y-sspc-repelen-agresion-en-concordia-sinaloa-ocho-agresores-muertos-dos-detenidos-y-un-arsenal-asegurado/",
-   "published": "2026-12-06T15:53:54+00:00",
-   "summary": "© 2026 Periodismo Negro · Propiedad del periodista Jaime Delgado Gaxiola. Política de Privacidad. Submit. Type above and press Enter to search. Press ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "a6bcd08a77e21a5e",
    "title": "Tensión y agresiones durante misa con María Corina Machado - El Periodista",
    "link": "https://www.elperiodista.cl/2026/12/tension-y-agresiones-durante-misa-con-maria-corina-machado/",
    "published": "2026-12-06T15:52:15+00:00",
-   "summary": "Grupos chavistas hostigaron a la líder opositora y a sus seguidores durante una peregrinación religiosa en Venezuela. También se denunciaron ataques ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
+   "summary": "... exilio. El ex candidato presidencial es reconocido por la oposición y varios gobiernos extranjeros como el ganador de las controvertidas ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -214,12 +1184,7 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: periodista exiliado (ES)",
-     "link": "https://www.elperiodista.cl/2026/12/tension-y-agresiones-durante-misa-con-maria-corina-machado/"
-    }
-   ]
+   "also_reported_by": []
   },
   {
    "id": "630b4ba0b6993eea",
@@ -230,57 +1195,6 @@
    "source": "Google Alert: journalist detained/arrested (EN)",
    "source_id": "alert_en_detained",
    "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "9c2da362b82a356a",
-   "title": "Fallece el periodista Carlos Elordi - El Periódico",
-   "link": "https://www.elperiodico.com/es/politica/20261206/fallece-periodista-carlos-elordi-137241623",
-   "published": "2026-12-06T15:40:43+00:00",
-   "summary": "Fue colaborador, entre otros medios de comunicación, de EL PERIÓDICO, El País, Cadena Ser y eldiario.es.",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "88dcdf7bd4d8df3b",
-   "title": "Nuevos antecedentes del caso Bellavista: estudiante sobreviviente declaró que fue ... - ADN Radio",
-   "link": "https://www.adnradio.cl/2026/12/06/nuevos-antecedentes-del-caso-bellavista-estudiante-sobreviviente-declaro-que-fue-agredido-tras-despertar-en-puente-alto/",
-   "published": "2026-12-06T15:35:44+00:00",
-   "summary": "Santa Rosa, comuna de Puente Alto, siendo agredido por uno de los sujetos con golpes de puño, causándole lesiones en su rostro y brazos”. Asimismo, se ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "c0c84f41f4a7b52e",
-   "title": "Detenido por presuntamente matar a puñaladas a un hombre tras una discusión en San ...",
-   "link": "https://www.20minutos.es/andalucia/sevilla/detenido-por-presuntamente-matar-punaladas-un-hombre-tras-una-discusion-san-juan-aznalfarache_7070227_0.html",
-   "published": "2026-12-06T15:34:29+00:00",
-   "summary": "La víctima recibió una puñalada en el pecho tras una discusión con el presunto agresor, con quien había mantenido una disputa anterior.",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -314,23 +1228,6 @@
    "summary": "... periodista Jaime Barrera ... secuestro exprés. En Sinaloa, seis presuntos integrantes de Fuerzas ...",
    "source": "Google Alert: periodista secuestrado/a (ES)",
    "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "0e106977bf750db1",
-   "title": "Dramático episodio con Evelyn von Brocke: un vecino la amenazó de muerte ... - Aire de Santa Fe",
-   "link": "https://www.airedesantafe.com.ar/espectaculos/dramatico-episodio-evelyn-von-brocke-un-vecino-la-amenazo-muerte-un-machete-y-termino-detenido-n678981",
-   "published": "2026-12-06T15:25:43+00:00",
-   "summary": "Dramático episodio con Evelyn von Brocke: un vecino la amenazó de muerte con un machete y terminó detenido. La periodista denunció al hombre tras ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -378,6 +1275,23 @@
      "link": "https://www.cubanet.org/esto-va-dedicado-al-pueblo-de-cuba-marti-noticias-conquista-un-nuevo-emmy/"
     }
    ]
+  },
+  {
+   "id": "16dc554db2ebea2c",
+   "title": "Óscar Martínez cuestiona en México el proyecto político de Bukele - Dosya Haber",
+   "link": "https://dosyahaber.com/post/oscar-martinez-cuestiona-en-mexico-el-proyecto-politico-de-bukele-17537384595635",
+   "published": "2026-12-06T15:11:25+00:00",
+   "summary": "Desde el exilio en territorio mexicano, adonde debió trasladarse ... El periodista reconoció que medidas como el Plan Control Territorial y ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
+   "language": "es",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
   },
   {
    "id": "733a0120bb882323",
@@ -431,14 +1345,14 @@
    "also_reported_by": []
   },
   {
-   "id": "97c8f9cc6d604a23",
-   "title": "Detenido en el aeropuerto de Madrid el líder de Revuelta, antigua rama juvenil de Vox",
-   "link": "https://www.eldiario.es/castilla-y-leon/politica/detenido-aeropuerto-barajas-lider-revuelta-antigua-rama-juvenil-cercana-vox_1_13719532.html",
-   "published": "2026-12-06T14:46:40+00:00",
-   "summary": "Cuando todo el poder se concentra en las mismas manos, el periodismo independiente se vuelve más necesario que nunca. En elDiario.es llevamos catorce ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
+   "id": "33973a62191411d3",
+   "title": "Ukraine-Russia war latest: CIA chief explains what it will take for Putin to consider peace",
+   "link": "https://uk.news.yahoo.com/ukraine-russia-war-latest-uk-085020554.html",
+   "published": "2026-12-06T14:58:34+00:00",
+   "summary": "... Latin America. \"Russia has now suffered over 1.6 million casualties ... Russia demands release of journalist arrested by ICE in Virginia.",
+   "source": "Google Alert: journalist detained/arrested (EN)",
+   "source_id": "alert_en_detained",
+   "language": "en",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -448,31 +1362,14 @@
    "also_reported_by": []
   },
   {
-   "id": "9c93fb7d01c9a19e",
-   "title": "Estudiante que sobrevivió a fatal asalto en Bellavista fue agredido por sujetos al despertar",
-   "link": "https://www.cooperativa.cl/noticias/pais/policial/homicidios/estudiante-que-sobrevivio-a-fatal-asalto-en-bellavista-fue-agredido-por/2026-12-06/111316.html",
-   "published": "2026-12-06T14:22:22+00:00",
-   "summary": "Periodista Digital: Cooperativa.cl. El joven relató que perdió la conciencia tras abordar un vehículo de unos desconocidos a la salida de una ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "35d0528e265a9e2f",
-   "title": "Desmintieron audio que aseguraba que el rescate de rehenes en el éxito Cartagena fue un montaje",
-   "link": "https://caracol.com.co/2026/12/06/desmintieron-audio-que-aseguraba-que-el-rescate-de-rehenes-en-el-exito-cartagena-fue-un-montaje/?outputType=amp",
-   "published": "2026-12-06T13:48:32+00:00",
-   "summary": "La grabación, difundida en redes sociales y atribuida al periodista Daniel Coronell, habría sido creada con inteligencia artificial.",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
+   "id": "0f82b3eb9b24ee4e",
+   "title": "Criminal \"business\" for a million euros: a network of Ukrainian scammers was covered in Germany",
+   "link": "https://eadaily.com/en/news/2026/12/06/criminal-business-for-a-million-euros-a-network-of-ukrainian-scammers-was-covered-in-germany",
+   "published": "2026-12-06T14:23:44+00:00",
+   "summary": "... Latin America · Africa · Iran · Other · Baltics. Themes. Politics · Economics ... detained six suspects, and in total, investigators managed to identify ...",
+   "source": "Google Alert: journalist detained/arrested (EN)",
+   "source_id": "alert_en_detained",
+   "language": "en",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -499,52 +1396,13 @@
    "also_reported_by": []
   },
   {
-   "id": "76f46f047d418a61",
+   "id": "41fc2b1083ee28a3",
    "title": "Muere Carlos Elordi, periodista y colaborador de elDiario.es",
-   "link": "https://www.eldiario.es/sociedad/muere-periodista-colaborador-eldiario-carlos-elordi-79-anos_1_13720168.html",
+   "link": "https://www.eldiario.es/sociedad/muere-periodista-colaborador-eldiario-carlos-elordi-79-anos_1_13720168.amp.html",
    "published": "2026-12-06T13:45:08+00:00",
-   "summary": "Conocido en los últimos años por su labor como analista político e internacional en la Cadena SER, El País, El Periódico de Catalunya y ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: periodista exiliado (ES)",
-     "link": "https://www.eldiario.es/sociedad/muere-periodista-colaborador-eldiario-carlos-elordi-79-anos_1_13720168.amp.html"
-    }
-   ]
-  },
-  {
-   "id": "6b369eb637863534",
-   "title": "Rincón de luna y misterio - Tandil - ABCHoy",
-   "link": "https://www.abchoy.com.ar/leernota/212798/rincon_luna_y_misterio.html",
-   "published": "2026-12-06T13:40:51+00:00",
-   "summary": "Bajo los pies, las baldosas todavía guardan la memoria de un pasado aurinegro. Es la cuadra de los naranjos, aquella que el gran periodista Julio ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "eb34b87e7b137732",
-   "title": "11 detenidos deja megaoperativo contra tráfico de drogas en tres campamentos de Osorno",
-   "link": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/06/11-detenidos-deja-megaoperativo-contra-trafico-de-drogas-en-tres-campamentos-de-osorno.shtml",
-   "published": "2026-12-06T13:37:46+00:00",
-   "summary": "En tanto, otro imputado de 31 años figura como segundo autor del secuestro y homicidio frustrado registrado en mayo. Incautación millonaria. En el ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
+   "summary": "Durante la Transición, Elordi fue quien organizó la primera conferencia de prensa de Santiago Carrillo tras su exilio, en el año 1976 y ante ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -589,40 +1447,6 @@
    "also_reported_by": []
   },
   {
-   "id": "9330f889df77841d",
-   "title": "Atacaron con palos y piedras la caravana de María Corina Machado durante su viaje a ...",
-   "link": "https://lafmnativa.com/mundiales/5748/Video-Atacaron-con-palos-y-piedras-la-caravana-de-Mar-a-Corina-Machado-durante-su-viaje-a-Santuario-en-Venezuela",
-   "published": "2026-12-06T12:45:44+00:00",
-   "summary": "La caravana de la líder opositora venezolana María Corina Machado fue atacada con piedras este sábado 5 de diciembre por simpatizantes del ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "dfa3e9d955e75c7e",
-   "title": "El líder de Caracas Piensa Diferente denuncia que fue arrestado arbitrariamente por orden ...",
-   "link": "https://www.infobae.com/venezuela/2026/12/06/el-lider-de-caracas-piensa-diferente-denuncia-que-fue-arrestado-arbitrariamente-por-orden-de-diosdado-cabello-el-jefe-te-mando-a-detener/",
-   "published": "2026-12-06T12:29:11+00:00",
-   "summary": "A Rodríguez, según su versión, le informaron que se quedaba detenido por orden directa de Cabello. ... periodista fue salvavidas · El hito ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "d506cab6988d6d7e",
    "title": "Not Far From Vienna, Ukrainian \"Oppositionists in Exile\" Attacked a Journalist Called \"Silence. Info\".",
    "link": "https://ground.news/article/not-far-from-vienna-ukrainian-oppositionists-in-exile-attacked-a-journalist-called-silence-info_08e0e2",
@@ -631,23 +1455,6 @@
    "source": "Google Alert: journalist attacked/assaulted (EN)",
    "source_id": "alert_en_attacked",
    "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "dbef3ea3bfd5c303",
-   "title": "Detienen a hombre de 27 años acusado de matar a su abuela de 72 en Renca tras ...",
-   "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/06/detienen-a-hombre-de-27-anos-acusado-de-matar-a-su-abuela-de-72-en-renca-tras-discusion-por-fogata.shtml",
-   "published": "2026-12-06T12:17:18+00:00",
-   "summary": "Periodista de BioBioChile. Domingo 06 diciembre de 2026 | 09:11 ... El detenido y sindicado como culpable de la agresión es un hombre chileno ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -691,40 +1498,6 @@
    "also_reported_by": []
   },
   {
-   "id": "35d30c504e58b917",
-   "title": "Morales Solá: \"Lo violento, lo peligroso y lo inútil\" - Tribuna de Periodistas",
-   "link": "https://periodicotribuna.com.ar/morales-sola-lo-violento-lo-peligroso-y-lo-inutil/",
-   "published": "2026-12-06T11:50:43+00:00",
-   "summary": "Sabía que la culpa caería sobre ella si la agresión física terminaba con un periodista herido o muerto por el intenso fanatismo que la rodeó cuando ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "95ed6cfb1c6b575f",
-   "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 5 de diciembre: dictan prisión ...",
-   "link": "https://www.infobae.com/mexico/2026/12/05/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-5-de-diciembre/",
-   "published": "2026-12-06T11:49:30+00:00",
-   "summary": "Un juez de control dictó prisión preventiva justificada contra Raziel Eugenio Chavarría Chavarría, alcalde de Jilotzingo, por el delito de secuestro ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "516ab29514b9414f",
    "title": "La Fiscalía del Tribunal Supremo pide el archivo de la querella contra Mazón por falso ... - Infobae",
    "link": "https://www.infobae.com/espana/agencias/2026/12/05/la-fiscalia-del-tribunal-supremo-pide-el-archivo-de-la-querella-contra-mazon-por-falso-testimonio-en-el-congreso/",
@@ -732,23 +1505,6 @@
    "summary": "El fiscal explica que el Tribunal Constitucional y la doctrina penal recuerdan que, \"si el compareciente acude en calidad de testigo, tiene la ...",
    "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
    "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "42f6338f825e659c",
-   "title": "Las huellas de la Comisaría 13: del secuestro investigado en 2012 al caso Solórzano Foppa",
-   "link": "https://www.prensalibre.com/guatemala/comunitario/las-huellas-de-la-comisaria-13-del-secuestro-investigado-en-2012-al-caso-solorzano-foppa/",
-   "published": "2026-12-06T11:33:28+00:00",
-   "summary": "Raúl Barreno Castillo. Periodista de Prensa Libre especializado en temas de seguridad y justicia con 25 años de experiencia. Lee más artículos de ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -776,62 +1532,6 @@
    "also_reported_by": []
   },
   {
-   "id": "d916384f8865abdd",
-   "title": "Chris Hemsworth protege a una periodista en plena entrevista - El Pespunte",
-   "link": "https://www.elpespunte.es/internacional/chris-hemsworth-protege-periodista-espontaneo-promocion-vengadores-doomsday-australia/20261206114734166883.html",
-   "published": "2026-12-06T11:13:40+00:00",
-   "summary": "Chris Hemsworth protege a una periodista de un espontáneo durante la promoción de 'Vengadores: Doomsday' en Australia ... Cine agresión Chris Hemsworth.",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "d47bfd82561dd443",
-   "title": "Godoy y la FGR: Línea de investigación liga al FBI con secuestro y traslado a EE.UU. de \"El Mayo\"",
-   "link": "https://www.diariodemexico.com/mi-nacion/fgr-vs-fbi-godoy-senala-linea-investigacion-esclarecer-secuestro-traslado-eeuu-el-mayo",
-   "published": "2026-12-06T11:09:59+00:00",
-   "summary": "“El periodista da a conocer, entre otras cosas, que obtuvo una declaración del FBI aceptando que el operativo fue de ellos, donde lograron la ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: periodista secuestrado/a (ES)",
-     "link": "https://www.diariodemexico.com/mi-nacion/fgr-vs-fbi-godoy-senala-linea-investigacion-esclarecer-secuestro-traslado-eeuu-el-mayo/amp"
-    }
-   ]
-  },
-  {
-   "id": "f4fd291d17e8512a",
-   "title": "Localizan a tres niñas y a su mamá tras presunto secuestro virtual en Guamúchil - Debate",
-   "link": "https://www.debate.com.mx/sinaloa/guamuchil/localizan-a-tres-ninas-y-a-su-mama-tras-presunto-secuestro-virtual-en-guamuchil-20261205-0085.html",
-   "published": "2026-12-06T10:56:39+00:00",
-   "summary": "Las tres menores y su madre, Diana Elizabeth, fueron localizadas por elementos de la Policía Municipal y entregadas a sus familiares, ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "a38722b64843bfd3",
    "title": "Diosdado Cabello respalda llamado de Delcy Rodríguez: «La fe se respeta y las diferencias ...",
    "link": "https://tenemosnoticias.com/nacionales/albertonews-com/diosdado-cabello-respalda-llamado-de-delcy-rodriguez-la-fe-se-respeta-y-las-diferencias-politicas-se-debaten-con-ideas-no-con-violencia-albertonews/",
@@ -839,40 +1539,6 @@
    "summary": "En la sección: Nacionales – AlbertoNews – Periodismo sin censura. ¿Te ... La periodista británica que no se dejó intimidar por un chavista ...",
    "source": "Google Alert: censura a periodistas (ES)",
    "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "f5820da28ff3c606",
-   "title": "El caso Galíndez y el periodismo de investigación norteamericano | Acento",
-   "link": "https://acento.com.do/cultura/el-caso-galindez-y-el-periodismo-de-investigacion-norteamericano-9802768.html",
-   "published": "2026-12-06T10:11:39+00:00",
-   "summary": "John Joseph Frank, ejecutor del secuestro. Vale también destacar cómo el propio Allen Dulles se involucra personalmente y con sus abogados en la ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "cc1e9b13bd82ec94",
-   "title": "Se fue el Papa, volvió la violencia - Diario San Rafael",
-   "link": "https://diariosanrafael.com.ar/se-fue-el-papa-volvio-la-violencia/",
-   "published": "2026-12-06T09:53:47+00:00",
-   "summary": "... periodista Julia Mengolini. Que un hombre con la máxima ... El video también representa una agresión contra periodistas varones y ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -900,23 +1566,6 @@
    "also_reported_by": []
   },
   {
-   "id": "a5809edfeaecaf61",
-   "title": "Jorge Agudelo reapareció en Santa Marta y aseguró que fue secuestrado",
-   "link": "https://www.elinformador.com.co/index.php/judiciales/71-judiciales-local/362921-jorge-agudelo-reaparecio-en-santa-marta-y-aseguro-que-fue-secuestrado",
-   "published": "2026-12-06T09:26:01+00:00",
-   "summary": "Después de 39 días sin conocerse su paradero, Jorge Luis Agudelo Apreza, dirigente político y excandidato a la Alcaldía de Santa Marta, ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "61627d0e7cb7a0b5",
    "title": "Los seis enemigos del periodismo, escribe Ivette Estrada - El Universal",
    "link": "https://www.eluniversal.com.mx/opinion/ivette-estrada/los-seis-enemigos-del-periodismo/",
@@ -934,13 +1583,13 @@
    "also_reported_by": []
   },
   {
-   "id": "33d659e2c53eedc7",
-   "title": "Invitada al Senado, atlantista… y extorsionadora - El Universal",
-   "link": "https://www.eluniversal.com.mx/opinion/bajo-reserva/invitada-al-senado-atlantista-y-extorsionadora/",
-   "published": "2026-12-06T09:03:47+00:00",
-   "summary": "| Foto. Dan prisión preventiva al alcalde de Jilotzingo, detenido en operativo Enjambre; es señalado de secuestro exprés ... periodista. Angélica ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
+   "id": "b3eda62b3af2dfdb",
+   "title": "Crónica de un abandono y una espera - La Gaceta",
+   "link": "https://www.lagaceta.com.ar/nota/1165789/la-gaceta-literaria/cronica-abandono-espera.html",
+   "published": "2026-12-06T09:00:57+00:00",
+   "summary": "... exilio y ella, niña, percibe un abandono; lo es con su propio cuerpo ... Josefina Licitra es periodista, guionista y escritora. Publicó los ...",
+   "source": "Google Alert: periodista exiliado (ES)",
+   "source_id": "alert_es_exilio",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -971,40 +1620,6 @@
      "link": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says"
     }
    ]
-  },
-  {
-   "id": "88360ab85c15de1a",
-   "title": "Abaten a 8 y detienen a 2 derivado de captura de El Doctor en Sinaloa - Quadratín México",
-   "link": "https://mexico.quadratin.com.mx/abaten-a-8-y-detienen-a-2-derivado-de-captura-de-el-doctor-en-sinaloa/",
-   "published": "2026-12-06T08:25:37+00:00",
-   "summary": "Omar García Harfuch anunció que fueron abatidos ocho presuntos delincuentes y dos detenidos, en Concordia, Sinaloa.",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "5d0f75d55fedde1f",
-   "title": "Capturan en Danlí a extraditable hondureño acusado de doble asesinato en Texas",
-   "link": "https://proceso.hn/capturan-en-danli-a-extraditable-hondureno-acusado-de-doble-asesinato-en-texas/",
-   "published": "2026-12-06T08:23:24+00:00",
-   "summary": "El detenido fue identificado como José Osman Aguilar Cantillano, quien figuraba entre los diez inmigrantes criminales más buscados del estado de ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
   },
   {
    "id": "e3c2ad3810ebbad3",
@@ -1075,23 +1690,6 @@
    "also_reported_by": []
   },
   {
-   "id": "cca5e208f8c53780",
-   "title": "Un alto jefe policial de la Unidad Regional IX detenido por acoso y abuso sexual",
-   "link": "https://sinmordaza.com/noticia/527817-un-alto-jefe-policial-de-la-unidad-regional-ix-detenido-por-acoso-y-abuso-sexual.html",
-   "published": "2026-12-06T07:18:24+00:00",
-   "summary": "La investigación está a cargo de la fiscal Elisabeth Aguirre, quien ordenó la detención, que fue efectuada por personal de la Agencia de Control ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "5282b3ad0babea5f",
    "title": "Nació en el exilio de sus padres, es una \"madrileña rioplatense\" que quiso ser arquitecta ...",
    "link": "https://www.elpais.com.uy/domingo/nacio-en-el-exilio-de-sus-padres-es-una-madrilena-rioplatense-que-quiso-ser-arquitecta-pero-el-teatro-la-abrazo",
@@ -1143,40 +1741,6 @@
    "also_reported_by": []
   },
   {
-   "id": "87101a8dead98384",
-   "title": "Muerte del sargento Sandoval: a días de la resolución sobre Romildo Rachz - Diario Norte",
-   "link": "https://www.diarionorte.com/337869-muerte-del-sargento-sandoval-a-dias-de-la-resolucion-sobre-romildo-rachz",
-   "published": "2026-12-06T07:03:31+00:00",
-   "summary": "La causa que conmocionó a Juan José Castelli tuvo un giro inesperado a fines de noviembre, cuando el periodista Romildo Ramón Lavia Rachz fue detenido ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "7e1446dcf192ed55",
-   "title": "Lo violento, lo peligroso y lo inútil - La Nación",
-   "link": "https://www.lanacion.com.ar/opinion/lo-violento-lo-peligroso-y-lo-inutil-nid06122026/",
-   "published": "2026-12-06T06:39:08+00:00",
-   "summary": "La deslealtad con Mondino coincidió con un video en el que el mandatario le abrió las puertas a la violencia física contra los periodistas. Más ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "b0e00a8ec4530334",
    "title": "Joven es agredido en RUTA; reaparece y pide más seguridad en el transporte público",
    "link": "https://oem.com.mx/elsoldepuebla/local/joven-es-agredido-en-ruta-reaparece-y-pide-mas-seguridad-en-el-transporte-publico-33468037",
@@ -1184,23 +1748,6 @@
    "summary": "El sospechoso de la agresión se dio a la fuga sin que las autoridades de la estación de RUTA hicieran algo para detenerlo.",
    "source": "Google Alert: reportero/a agredido/a (ES, variante)",
    "source_id": "alert_es_reportero",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "e32de9660078d9e5",
-   "title": "Arresto - The Jerusalem Post",
-   "link": "https://www.jpost.com/onlybody/tags/arresto",
-   "published": "2026-12-06T06:09:54+00:00",
-   "summary": "Hija de la estrella judía Maggie Gylenhaal arrestada en protesta pro Palestina en Columbia · Líder de culto satánico arrestado durante protestas de ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -1228,23 +1775,6 @@
    "also_reported_by": []
   },
   {
-   "id": "08e690ae92fde2b3",
-   "title": "Delcy Rodríguez llama a detener la violencia política tras agresión a caravana de Machado",
-   "link": "https://es-us.noticias.yahoo.com/delcy-rodr%C3%ADguez-llama-detener-violencia-051357979.html",
-   "published": "2026-12-06T05:54:20+00:00",
-   "summary": "El grupo que iba con la líder opositora fue agredido con piedras cuando se dirigía al santuario de la Virgen de Coromoto, en Guanare.",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "949d425e1783651c",
    "title": "Historian Alexander Aviña examines Trump administration policies in Latin America - NPR",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
@@ -1253,40 +1783,6 @@
    "source": "Google Alert: journalist threatened/harassed (EN)",
    "source_id": "alert_en_threatened",
    "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "0cb2a89eb8fc7d24",
-   "title": "Chavistas irrumpieron en el santuario de la Virgen de Coromoto en Guanare - El Carabobeño",
-   "link": "https://www.el-carabobeno.com/chavistas-irrumpieron-en-el-santuario-de-la-virgen-de-coromoto/",
-   "published": "2026-12-06T05:26:07+00:00",
-   "summary": "Iban muchos vestidos de rojo y en actitud violenta.Entraron al santuario y subieron al espacio del altar. Los periodistas Leonaldi Meza y Gabriel ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "952d9452a2d1cd13",
-   "title": "▷ VIDEO | Dirigente nacional de Vente Venezuela Guillermo López denuncia agresión ...",
-   "link": "https://www.elimpulso.com/2026/12/05/video-dirigente-nacional-de-vente-venezuela-guillermo-lopez-denuncia-agresion-durante-caravana-hacia-guanare-5dic/",
-   "published": "2026-12-06T05:09:48+00:00",
-   "summary": "El dirigente nacional de Vente Venezuela, Guillermo López, denunció este sábado 5 de diciembre que fue agredido en la caravana con María Corina ...",
-   "source": "Google Alert: periodista agredido/atacado (ES)",
-   "source_id": "alert_es_agredido",
-   "language": "es",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -1330,40 +1826,6 @@
    "also_reported_by": []
   },
   {
-   "id": "a2b99535089e34e3",
-   "title": "Allanamientos y un detenido en Concordia por una red narco internacional - 9 Digital",
-   "link": "https://9digital.com.ar/allanamientos-y-un-detenido-en-concordia-por-una-red-narco-internacional-decomisaron-100-kilos-de-cocaina/",
-   "published": "2026-12-06T05:00:43+00:00",
-   "summary": "La banda utilizaba territorio argentino como plataforma logística para enviar cargamentos de cocaína en contenedores desde la Terminal Portuaria de ...",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "aa91499d763e4bad",
-   "title": "José Ramón Fernández arremete contra exfutbolistas que se convierten en analistas - Infobae",
-   "link": "https://www.infobae.com/mexico/deportes/2026/12/05/jose-ramon-fernandez-arremete-contra-exfutbolistas-que-se-convierten-en-analistas-abaratan-las-mesas-de-debate/",
-   "published": "2026-12-06T04:49:55+00:00",
-   "summary": "El periodista considera que la profesión se ha desvíado gracias a la incursión de jugadores en los medios de comunicación.",
-   "source": "Google Alert: periodista detenido/a (ES)",
-   "source_id": "alert_es_detenido",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "582dab2e5054a6ed",
    "title": "Fernando Lussón.- La judicialización de la política no se apagará - Diario Palentino",
    "link": "https://www.diariopalentino.es/opinion/z25225aac-a04a-404d-b3e68ffea912fd07/202612/la-judicializacion-de-la-politica-no-se-apagara",
@@ -1371,23 +1833,6 @@
    "summary": "Periodista. La judicialización de la política no se apagará. 05/12 ... querella un refrito del refrito que había realizado la Unidad Central ...",
    "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
    "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "211607664aad10e1",
-   "title": "FGR investiga posible intervención del FBI en secuestro de 'El Mayo' Zambada",
-   "link": "https://seunonoticias.mx/2026/12/05/fgr-investiga-posible-intervencion-del-fbi-en-secuestro-de-el-mayo-zambada/",
-   "published": "2026-12-06T04:34:15+00:00",
-   "summary": "Las investigaciones cobraron fuerza después de que el periodista Luis Chaparro difundiera información sobre documentos atribuidos al FBI que ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -1432,11 +1877,28 @@
    "also_reported_by": []
   },
   {
-   "id": "14439d1c4feebcbd",
+   "id": "e1defea1c4f28ad8",
+   "title": "Venezuela opposition leader María Corina Machado's convoy attacked by protesters - WION",
+   "link": "https://www.wionews.com/world/venezuela-maria-corina-machado-convoy-attacked-protesters-guanare-1796524386002/amp",
+   "published": "2026-12-06T03:57:31+00:00",
+   "summary": "Machado returned to Venezuela as a Nobel Prize winner in 2025 after the US abduction of the then President Nicholas Maduro, but was passed over by the ...",
+   "source": "Google Alert: journalist attacked/assaulted (EN)",
+   "source_id": "alert_en_attacked",
+   "language": "en",
+   "country": null,
+   "category": "libertad_prensa",
+   "topics": [
+    "libertad_prensa"
+   ],
+   "tags": [],
+   "also_reported_by": []
+  },
+  {
+   "id": "feb98cecec15b59a",
    "title": "Periodista Oscar Martínez 'desnuda' en México a Bukele y las “ocurrencias” de su gobierno",
-   "link": "https://es-us.noticias.yahoo.com/periodista-oscar-mart%C3%ADnez-desnuda-m%C3%A9xico-033658996.html",
-   "published": "2026-12-06T03:58:31+00:00",
-   "summary": "... exilio en México y muestra datos que permiten conocerlo como presidente y como político. Creer con ignorancia. Tras su llegada a la presidencia ...",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/periodista-oscar-martinez-desnuda-en-mexico-a-bukele-y-las-ocurrencias-de-su-gobierno/",
+   "published": "2026-12-06T03:20:27+00:00",
+   "summary": "... exilio en México y muestra datos que permiten conocerlo como presidente y como político. Tras su llegada a la presidencia, Bukele ha sido conocido ...",
    "source": "Google Alert: periodista exiliado (ES)",
    "source_id": "alert_es_exilio",
    "language": "es",
@@ -1446,33 +1908,21 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "c553059d8fa784eb",
-   "title": "Amigo sobreviviente despide con emoción a Maximiliano Rosas: «Estaré eternamente agradecido»",
-   "link": "https://www.canal9.cl/episodios/2026/12/05/eternamente-agradecido-amigo-sobreviviente-dedica-sentida-despedida-a-maximiliano-rosas",
-   "published": "2026-12-06T03:24:16+00:00",
-   "summary": "Ambos y un tercer amigo eran parte de una investigación por un presunto secuestro. En su cuenta de Instagram, el joven cubano-español publicó un ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
+   "also_reported_by": [
+    {
+     "source": "Google Alert: periodista exiliado (ES)",
+     "link": "https://es-us.noticias.yahoo.com/periodista-oscar-mart%C3%ADnez-desnuda-m%C3%A9xico-033658996.html"
+    }
+   ]
   },
   {
    "id": "be004557ff7bc721",
    "title": "Nosotros los matamos - El Cohete a la Luna",
    "link": "https://www.elcohetealaluna.com/nosotros-los-matamos/",
    "published": "2026-12-06T03:02:46+00:00",
-   "summary": "... secuestro que sufrió junto a su esposa por parte de la banda de Aníbal Gordon a pocas semanas de la Masacre de San Patricio. Allí detalla las ...",
-   "source": "Google Alert: periodista secuestrado/a (ES)",
-   "source_id": "alert_es_secuestrado",
+   "summary": "Por aquellos días, el abogado y periodista mantenía un cruce mediático –que derivó luego en querella judicial– con la actriz y conductora Moria ...",
+   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
+   "source_id": "alert_es_demanda",
    "language": "es",
    "country": null,
    "category": "libertad_prensa",
@@ -1480,12 +1930,7 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-     "link": "https://www.elcohetealaluna.com/nosotros-los-matamos/"
-    }
-   ]
+   "also_reported_by": []
   },
   {
    "id": "a4942419cc4d2f42",
@@ -1591,23 +2036,6 @@
    ]
   },
   {
-   "id": "7139505cc6421155",
-   "title": "Informar puede costar desde el exilio hasta la muerte - Proceso Digital",
-   "link": "https://proceso.hn/informar-puede-costar-desde-el-exilio-hasta-la-muerte/",
-   "published": "2026-12-06T01:04:05+00:00",
-   "summary": "Detrás de cada amenaza a un periodista hay una verdad que corre el riesgo de no ser contada. Esa es una de las conclusiones más contundentes del ...",
-   "source": "Google Alert: periodista exiliado (ES)",
-   "source_id": "alert_es_exilio",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "46c10943cfd09070",
    "title": "Dominique Metzger conquistó la playa con la bikini que se impone para 2027: sus postales al natural",
    "link": "https://www.anroca.com.ar/noticias/2026/12/05/235823-dominique-metzger-conquisto-la-playa-con-la-bikini-que-se-impone-para-2027-sus-postales-al-natural",
@@ -1642,23 +2070,6 @@
    "also_reported_by": []
   },
   {
-   "id": "6318bf72efffc5d5",
-   "title": "El periodista Jorge Robledo advierte que la inteligencia artificial puede moldear el ...",
-   "link": "https://oem.com.mx/eloccidental/cultura/el-periodista-jorge-robledo-advierte-que-la-inteligencia-artificial-puede-moldear-el-pensamiento-humano-33465059",
-   "published": "2026-12-06T00:14:16+00:00",
-   "summary": "Caricaturistas alertan sobre riesgos de censura ante leyes ambiguas · horoscopelarge. Newsletter. ¿Te quedas fuera de la conversación? Mandamos a tu ...",
-   "source": "Google Alert: censura a periodistas (ES)",
-   "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "e50783b95dc48762",
    "title": "Delhi Police bust high-tech luxury car theft gang, 5 arrested - Big News Network.com",
    "link": "https://www.bignewsnetwork.com/news/279485219/delhi-police-bust-high-tech-luxury-car-theft-gang-5-arrested",
@@ -1667,23 +2078,6 @@
    "source": "Google Alert: journalist detained/arrested (EN)",
    "source_id": "alert_en_detained",
    "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "d5c9618cafef9dae",
-   "title": "Presentan en Playas de Tijuana libro sobre exilio y música",
-   "link": "https://www.tijuanaenlinea.com/gestion-publica/2026/12/05/presentan-en-playas-de-tijuana-libro-sobre-exilio-y-musica/",
-   "published": "2026-12-06T00:11:38+00:00",
-   "summary": "La obra fue escrita en conjunto por la periodista chilena Ana Campos y el músico argentino Amílcar Nadal.",
-   "source": "Google Alert: periodista exiliado (ES)",
-   "source_id": "alert_es_exilio",
-   "language": "es",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -1707,12 +2101,7 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: journalist detained/arrested (EN)",
-     "link": "https://havanatimes.org/opinion/dont-let-them-push-you-around/"
-    }
-   ]
+   "also_reported_by": []
   },
   {
    "id": "f4d9c42c1074bdea",
@@ -1723,57 +2112,6 @@
    "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
    "source_id": "alert_es_demanda",
    "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "2736e9ffa6924be2",
-   "title": "DEL REPORTERO Tik Tok y los feminicidios - El Sol de Puebla - El Sol de México",
-   "link": "https://oem.com.mx/elsoldepuebla/analisis/del-reportero-tik-tok-y-los-feminicidios-33435600",
-   "published": "2026-12-05T23:32:11+00:00",
-   "summary": "La Fiscalía del Estado de Puebla indaga si los feminicidios de dos menores de edad están vinculados a retos virales difundidos en plataformas como ...",
-   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
-   "source_id": "alert_es_reportero",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "2066d93b4c1e1da1",
-   "title": "Presuntos extorsionadores usan un dron para dejar dinamita en la casa de un periodista en Ancón",
-   "link": "https://www.infobae.com/video/actualidad/presuntos-extorsionadores-usan-un-dron-para-dejar-dinamita-en-la-casa-de-un-periodista-en-ancon/HkAYYRq3/",
-   "published": "2026-12-05T22:40:25+00:00",
-   "summary": "El periodista Carlos Fuentes, director de TVO Ancón, denunció haber recibido amenazas y un cartucho de dinamita arrojado en el patio de su ...",
-   "source": "Google Alert: periodista exiliado (ES)",
-   "source_id": "alert_es_exilio",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "f59908d926d46161",
-   "title": "Nicaraguan Deportees Survive Fire in the Central African Republic - Havana Times",
-   "link": "https://havanatimes.org/news/nicaraguan-deportees-survive-fire-in-the-central-african-republic/",
-   "published": "2026-12-05T22:34:35+00:00",
-   "summary": "Nicaraguan migrants deported by the United States to the Central African Republic survived a fire that engulfed a reception center in Bangui.",
-   "source": "Google Alert: journalist detained/arrested (EN)",
-   "source_id": "alert_en_detained",
-   "language": "en",
    "country": null,
    "category": "libertad_prensa",
    "topics": [
@@ -1800,368 +2138,6 @@
    "also_reported_by": []
   },
   {
-   "id": "36a107d55c5c7ace",
-   "title": "Former UConn coach Jim Mora sues Colorado State after firing - TheHour",
-   "link": "https://www.thehour.com/sports/uconn-football/article/jim-mora-colorado-state-fired-lawsuit-22565494.php",
-   "published": "2026-12-05T22:00:39+00:00",
-   "summary": "... lawsuit. His attorneys also notified the state of Colorado that they ... Latin America and the Caribbean. 5. Hearst Connecticut Media Group ...",
-   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
-   "source_id": "alert_en_legal",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "324d7ff33c5f8098",
-   "title": "Caravana de opositora venezolana Corina Machado fue atacada con piedras y botellas",
-   "link": "https://lajornadasanluis.com.mx/caravana-de-opositora-venezolana-corina-machado-fue-atacada-con-piedras-y-botellas/",
-   "published": "2026-12-05T21:47:45+00:00",
-   "summary": "Machado viajaba a la basílica de la Virgen de Coromoto, santa patrona de Venezuela, a unos 400 kilómetros de Caracas, cuando vehículos de su caravana ...",
-   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
-   "source_id": "alert_es_reportero",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "cf365d7e1926b38b",
-   "title": "Giro escalofriante en el caso Agostina Vega: el macabro hallazgo en el celular que lo cambia todo",
-   "link": "https://www.quepasasalta.com.ar/argentina/giro-escalofriante-en-el-caso-agostina-vega-el-macabro-hallazgo-en-el-celular-que-lo-cambia-todo/",
-   "published": "2026-12-05T21:46:06+00:00",
-   "summary": "La querella expuso pericias en celulares, denuncias previas y antecedentes rumbo al juicio oral previsto para 2027.",
-   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-   "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "b168188144157eed",
-   "title": "Motorcade of Venezuelan Opposition Leader Machado Attacked - Bluewin",
-   "link": "https://www.bluewin.ch/en/news/motorcade-of-venezuelan-opposition-leader-machado-attacked-li.3700245",
-   "published": "2026-12-05T21:21:41+00:00",
-   "summary": "As described, among others, by the journalists ... The United States, Canada, and several Latin American countries recognized González as the legitimate ...",
-   "source": "Google Alert: journalist attacked/assaulted (EN)",
-   "source_id": "alert_en_attacked",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "403db0f37b357dfc",
-   "title": "Ukraine-Russia war latest: Zelensky slams Putin for 'vile' Christmas tree attack injuring baby and child",
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-uk-france-nato-nuclear-accident-b3097245.html",
-   "published": "2026-12-05T21:19:09+00:00",
-   "summary": "... Latin America who had been coerced into fighting. Metreweli said Russia ... Russia demands release of journalist arrested by ICE in Virginia.",
-   "source": "Google Alert: journalist detained/arrested (EN)",
-   "source_id": "alert_en_detained",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "1bb3b4899fab90b5",
-   "title": "\"Y todo lo planificado resultó\": Hijo de Zalo Reyes contó la verdad detrás del episodio en ...",
-   "link": "https://www.meganoticias.cl/amp/tendencias/537960-y-todo-lo-planificado-resulto-hijo-de-zalo-reyes-conto-la-verdad-detras-del-episodio-en-que-su-padre-comio-una-cebolla-en-tv-tndc01-05-12-2026.html",
-   "published": "2026-12-05T20:47:46+00:00",
-   "summary": "La revelación se conoció en la emisión del martes de \"Biografías\", programa conducido por la periodista Soledad Onetto y cuyos detalles fueron ...",
-   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-   "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "83e74ef1b1d77ea7",
-   "title": "La causa de muerte de mujer en Los Ríos - Ensegundos.do",
-   "link": "https://ensegundos.do/2026/12/05/la-causa-de-muerte-de-mujer-en-los-rios/",
-   "published": "2026-12-05T20:38:32+00:00",
-   "summary": "La periodista y miembro de la Armada de República Dominicana, Ovanny Michelle Quezada González, de 26 años, habría fallecido por asfixia pulmonar, ...",
-   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-   "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "5ce40e79d424c339",
-   "title": "PAN advierte posible demanda contra el IEEH si eliminan pagos a representantes partidistas",
-   "link": "https://criteriohidalgo.com/noticias/hidalgo/pan-advierte-posible-demanda-contra-el-ieeh-si-eliminan-pagos-a-representantes-partidistas",
-   "published": "2026-12-05T20:36:36+00:00",
-   "summary": "PAN advierte posible demanda contra el IEEH si eliminan pagos a representantes partidistas. Rafael Sánchez Hernández cuestionó la iniciativa para ...",
-   "source": "Google Alert: demanda/persecución legal contra periodista (ES)",
-   "source_id": "alert_es_demanda",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "84fd6c7e2969ca76",
-   "title": "Romina Pistolas irrumpió con atuendo sin censura e incendió gala del Copihue - La Cuarta",
-   "link": "https://www.lacuarta.com/espectaculos/noticia/romina-pistolas-irrumpio-con-atuendo-sin-censura-e-incendio-gala-del-copihue-quedo-en-colaless-y-dejo-a-todos-en-shock/",
-   "published": "2026-12-05T20:30:47+00:00",
-   "summary": "La escritora mostró toda su osadía al levantar su vestido en la alfombra roja del certamen pop.",
-   "source": "Google Alert: censura a periodistas (ES)",
-   "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "073f83e6a19f4003",
-   "title": "¿Quién es el piloto que sobrevoló La Habana y lanzó panfletos sobre Cuba? - La FM",
-   "link": "https://www.lafm.com.co/internacional/quien-piloto-sobrevolo-la-habana-lanzo-panfletos-sobre-cuba-419365",
-   "published": "2026-12-05T19:27:53+00:00",
-   "summary": "El poeta y periodista independiente cubano, Ariel Maceo Téllez, quien ha denunciado la censura en su país, publicó en su red social de X un ...",
-   "source": "Google Alert: censura a periodistas (ES)",
-   "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "6f4686c159bd64cc",
-   "title": "Latin America, Caribbean bloc says 'we have the merit' to head UN - Yahoo",
-   "link": "https://www.yahoo.com/news/articles/latin-america-caribbean-bloc-urges-221936003.html",
-   "published": "2026-12-05T19:02:47+00:00",
-   "summary": "We have the regional rotation. So what is on the way?\" Uruguay's UN ambassador, Laura Dupuy Lasserre, told reporters at UN headquarters on behalf of ...",
-   "source": "Google Alert: journalist detained/arrested (EN)",
-   "source_id": "alert_en_detained",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "3586e3e16bcc7c13",
-   "title": "Did the Journalists' Union Reject Ellie Hodges Over Her Political Views? | The Daily Dazzling Dawn",
-   "link": "https://dazzlingdawn.com/2026/12/05/did-the-journalists-union-reject-ellie-hodges-over-her-political-views",
-   "published": "2026-12-05T18:48:59+00:00",
-   "summary": "... press freedom and political bia. ... Latin America · UK · Oceania · Dazzle Drafts · UK · Hajj & Umrah · Politics ...",
-   "source": "Google Alert: press freedom attack (EN)",
-   "source_id": "alert_en_press_freedom",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "9ef4ba17cd0b9c46",
-   "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line - AP News",
-   "link": "https://apnews.com/article/drake-kendrick-lawsuit-universal-7c45df0887383063937edda2d58112f3",
-   "published": "2026-12-05T18:42:23+00:00",
-   "summary": "A lawyer for rap superstar Drake says that even though nasty insults are a bedrock feature of rap battles, Kendrick Lamar's 2024 diss track “Not ...",
-   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
-   "source_id": "alert_en_legal",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "40f9101ff84b48de",
-   "title": "Presentarán en Tijuana libro sobre migración, identidad y música en Casa de la Cultura de Playas",
-   "link": "https://bajanews.mx/Cali-Baja/63477/presentaran-en-tijuana-libro-sobre-migracion-identidad-y-musica-en-casa-de-la-cultura-de-playas",
-   "published": "2026-12-05T18:30:01+00:00",
-   "summary": "Una historia marcada por el exilio ... La obra fue escrita por la periodista chilena Ana Campos y el músico argentino Amílcar Nadal; la pre ..",
-   "source": "Google Alert: periodista exiliado (ES)",
-   "source_id": "alert_es_exilio",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "c764ad99f0a26703",
-   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "link": "https://www.bbc.com/news/articles/crp3eze24w1po",
-   "published": "2026-12-05T18:29:22+00:00",
-   "summary": "Of the six firing squad executions that have happened since the death penalty was reinstated, South Carolina-based Associated Press reporter Jeffrey ...",
-   "source": "Google Alert: journalist detained/arrested (EN)",
-   "source_id": "alert_en_detained",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "33c4361a07f2481b",
-   "title": "Venezuela: La caravana de María Corina Machado es agredida por grupos chavistas en la ...",
-   "link": "https://elcomercio.pe/mundo/venezuela/venezuela-la-caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas-en-la-via-a-la-peregrinacion-guanare-lara-chavismo-ultimas-noticia/",
-   "published": "2026-12-05T18:16:18+00:00",
-   "summary": "La caravana de María Corina Machado, atacada durante su peregrinación católica en Venezuela Un grupo de chavistas lanza piedras contra los ...",
-   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
-   "source_id": "alert_es_reportero",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": [
-    {
-     "source": "Google Alert: periodista agredido/atacado (ES)",
-     "link": "https://www.infobae.com/venezuela/2026/12/05/la-caravana-de-maria-corina-machado-fue-atacada-por-grupos-chavistas-mientras-viajaba-a-una-peregrinacion-catolica/"
-    }
-   ]
-  },
-  {
-   "id": "2a49ea0c67021a94",
-   "title": "Freedom Desk: Press freedom groups warn of worrying trends in Ukraine - The Washington Post",
-   "link": "https://www.washingtonpost.com/press-freedom-desk/2026/12/05/freedom-desk-press-freedom-groups-warn-worrying-trends-ukraine/",
-   "published": "2026-12-05T18:08:47+00:00",
-   "summary": "... journalist Austin Tice's disappearance is extradited to France; a Spanish reporter is assaulted ... Latin America: RSF launches advisory board to ...",
-   "source": "Google Alert: journalist attacked/assaulted (EN)",
-   "source_id": "alert_en_attacked",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "f24954a5e904a073",
-   "title": "Zahra Joya alerta sobre el \"apartheid de género\" en Afganistán - Sistema Mexiquense",
-   "link": "https://mexiquensedigital.com/noticias/zahra-joya-alerta-sobre-el-apartheid-de-genero-en-afganistan/15_20261205172355_63031",
-   "published": "2026-12-05T18:08:43+00:00",
-   "summary": "Desde el exilio, la periodista describe un panorama de exclusión para las mujeres afganas, quienes enfrentan prohibiciones para estudiar más allá ...",
-   "source": "Google Alert: periodista exiliado (ES)",
-   "source_id": "alert_es_exilio",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "bff5fcf99a4e1bde",
-   "title": "Javier Milei Shares AI Video Attacking Journalists, Argentine Journalism Forum Condemns",
-   "link": "https://newscord.org/article/javier-milei-shares-ai-video-attacking-journalists-argentine-journalism-forum-co--Story_20261203_Mileidivulgavdeofeit2b023262",
-   "published": "2026-12-05T17:50:21+00:00",
-   "summary": "South America. Published 5 Dec 2026, 05:20 UTC. Head-and-shoulders portrait of a man in suit, smiling at camera. South America03 December, 20262 min ...",
-   "source": "Google Alert: journalist attacked/assaulted (EN)",
-   "source_id": "alert_en_attacked",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "ee129df4ca0ea2cc",
-   "title": "Fired football coach Jim Mora files a lawsuit against Colorado State and chancellor Tony Frank",
-   "link": "https://apnews.com/article/jim-mora-colorado-state-lawsuit-31cfa3b994de4b8b5174a5261fc34b5f",
-   "published": "2026-12-05T17:36:34+00:00",
-   "summary": "The attorneys for Jim Mora filed a lawsuit Friday against Colorado ... Latin America · Europe · Africa · Middle East · U.S. · Immigration · Weather ...",
-   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
-   "source_id": "alert_en_legal",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "b808c6130f9acb4d",
-   "title": "Fiscalía capitalina aprehende a feminicida en la alcaldía Cuauhtémoc - Sociedad Noticias",
-   "link": "https://sociedad-noticias.com/2026/12/04/fiscalia-capitalina-aprehende-a-feminicida-en-la-alcaldia-cuauhtemoc/",
-   "published": "2026-12-05T16:30:40+00:00",
-   "summary": "Por Fausto Hernández | Reportero. La Fiscalía General de Justicia (FGR) ... De acuerdo con las investigaciones ministeriales, el hombre habría agredido ...",
-   "source": "Google Alert: reportero/a agredido/a (ES, variante)",
-   "source_id": "alert_es_reportero",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "a299c14d4f5f6d83",
    "title": "Who is Punjab gangster Prabh Dassuwal, subject of a global manhunt that ended in Spain",
    "link": "https://theprint.in/india/who-is-punjab-gangster-prabh-dassuwal-subject-of-a-global-manhunt-that-ended-in-spain/3118686/",
@@ -2179,81 +2155,13 @@
    "also_reported_by": []
   },
   {
-   "id": "bfabd5b44dd4234c",
-   "title": "Pine Bluff man arrested after investigators find videos showing rape of infant",
-   "link": "https://www.arkansasonline.com/news/2026/dec/04/pine-bluff-man-arrested-child-abuse-material/",
-   "published": "2026-12-05T16:05:56+00:00",
-   "summary": "The tip, originating from the Cyber Crime Center's Child Exploitation Investigations Unit Victim Identification Lab at Homeland Security ...",
-   "source": "Google Alert: journalist detained/arrested (EN)",
-   "source_id": "alert_en_detained",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "a446786c3c5b4b9b",
-   "title": "Jared Kushner Sues Simon & Schuster and Matthew Cole Over “Princes and Thieves”",
-   "link": "https://newscord.org/article/jared-kushner-sues-simon-and-schuster-and-matthew-cole-over-princes-and-thieves--Story_20261205_KushnersLawsuitIsSucff7bd712",
-   "published": "2026-12-05T16:04:41+00:00",
-   "summary": "4 Other2 Latin American2 Western Mainstream3 Other source types. This ... Kushner accuses journalist, book publisher of defamation in new lawsuit.",
-   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
-   "source_id": "alert_en_legal",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "66f841d95c8dc280",
-   "title": "Police: Miami man confesses to shooting at man who 'had threatened to kill him'",
-   "link": "https://www.local10.com/news/2026/12/04/police-miami-man-confesses-to-shooting-at-man-who-had-threatened-to-kill-him/",
-   "published": "2026-12-05T15:27:59+00:00",
-   "summary": "Miami Art Week: Pinta celebrates Latin America in Coconut Grove. 2 hours ... The Emmy Award-winning journalist joined the Local 10 News team in 2013.",
-   "source": "Google Alert: journalist threatened/harassed (EN)",
-   "source_id": "alert_en_threatened",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "81122a277e818178",
-   "title": "DRC journalist Steve Wembi protests watchlist inclusion over alleged FRN reporting",
-   "link": "https://eastleighvoice.co.ke/democratic-republic-of-congo/431969/drc-journalist-steve-wembi-protests-watchlist-inclusion-over-alleged-frn-reporting",
-   "published": "2026-12-05T14:09:39+00:00",
-   "summary": "“A journalist can be forced into exile, but their right to inform ... US issues alert over 'possible long-range attacks on Ethiopian military ...",
-   "source": "Google Alert: journalist exiled (EN)",
-   "source_id": "alert_en_exile",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
    "id": "86ac87e42afa1f1a",
    "title": "Three Journalists Attacked in Four Days Across Latin America, Two Murdered - Archyde",
    "link": "https://www.archyde.com/three-journalists-attacked-in-four-days-across-latin-america-two-murdered/",
    "published": "2026-12-05T09:30:15+00:00",
-   "summary": "Costa Rican reporter Camilo Rodríguez was gunned down on Monday while driving by a man on a motorcycle, the first journalist murdered in the country ...",
-   "source": "Google Alert: journalist murdered / reporter killed (EN)",
-   "source_id": "alert_en_murdered",
+   "summary": "Costa Rica Journalist Killed in Brazen Attack: Who Is Behind It? | ... Follow all the latest reporting on News. More on Latin America: IMF Projects ...",
+   "source": "Google Alert: journalist killed (EN)",
+   "source_id": "alert_en_killed",
    "language": "en",
    "country": null,
    "category": "libertad_prensa",
@@ -2261,75 +2169,12 @@
     "libertad_prensa"
    ],
    "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "a256dc675e3f687a",
-   "title": "Journalist Killed by Helicopter Crash Went to Work to 'Report on Someone Else's Tragedy ...",
-   "link": "https://uk.news.yahoo.com/journalist-killed-helicopter-crash-went-033427718.html",
-   "published": "2026-12-05T04:06:45+00:00",
-   "summary": "The lawsuit alleges that multiple companies failed to ensure the helicopter was safe and properly maintained before the fatal crash.",
-   "source": "Google Alert: journalist legal harassment / SLAPP (EN)",
-   "source_id": "alert_en_legal",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "fccb3e1935e337fb",
-   "title": "Venezuelan opposition leader returns after two years in exile | The Guardian - PressReader",
-   "link": "https://www.pressreader.com/uk/the-guardian/20261205/282187953116185",
-   "published": "2026-12-05T01:44:05+00:00",
-   "summary": "Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela's stolen 2024 presidential election, has returned to the South ...",
-   "source": "Google Alert: journalist attacked/assaulted (EN)",
-   "source_id": "alert_en_attacked",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "69dc0705965eee0b",
-   "title": "Chef assaulted on New York City subway platform declared dead, Brooklyn DA says",
-   "link": "https://www.modernghana.com/videonews/abc/1/766266",
-   "published": "2026-12-05T00:43:17+00:00",
-   "summary": "Latin America · Middle East · US & Canada · International · MORE CATEGORIES ... Russia threatens retaliation over arrest of state TV reporter in U.S..",
-   "source": "Google Alert: journalist attacked/assaulted (EN)",
-   "source_id": "alert_en_attacked",
-   "language": "en",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
-  },
-  {
-   "id": "d32fdbda88680c10",
-   "title": "Cátedra de libertad de expresión: permanecer exiliado para ejercer el periodismo",
-   "link": "https://comsoc.udg.mx/noticias/catedra-de-libertad-de-expresion-permanecer-exiliado-para-ejercer-el-periodismo",
-   "published": "2026-12-05T00:32:10+00:00",
-   "summary": "Para Carla Gloria Calomé la censura era parte de su vida al residir en Cuba; sin embargo, su participación como periodista la llevó poco a poco a ...",
-   "source": "Google Alert: censura a periodistas (ES)",
-   "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
-   "also_reported_by": []
+   "also_reported_by": [
+    {
+     "source": "Google Alert: journalist murdered / reporter killed (EN)",
+     "link": "https://www.archyde.com/three-journalists-attacked-in-four-days-across-latin-america-two-murdered/"
+    }
+   ]
   },
   {
    "id": "ec67e3507faae4f4",
@@ -2348,23 +2193,6 @@
    "tags": [
     "Chilling Statement"
    ],
-   "also_reported_by": []
-  },
-  {
-   "id": "d12f9466e3910279",
-   "title": "Maria paz arancibia sin censura",
-   "link": "https://fasmomelcul.blog/yjly/yjlyjpfies",
-   "published": "2026-12-04T21:32:20+00:00",
-   "summary": "Oct 17, 2024 · La periodista de CHV Noticias, María Paz Arancibia, compartió sus primeros registros tras anunciar su arribo a Arsmate, el conocido “ ...",
-   "source": "Google Alert: censura a periodistas (ES)",
-   "source_id": "alert_es_censura",
-   "language": "es",
-   "country": null,
-   "category": "libertad_prensa",
-   "topics": [
-    "libertad_prensa"
-   ],
-   "tags": [],
    "also_reported_by": []
   },
   {
