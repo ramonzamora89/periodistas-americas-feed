@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01T17:23:04.437868+00:00",
+ "last_run": "2027-01-02T01:58:54.482905+00:00",
  "sources": [
   {
    "id": "cpj_americas_en",
@@ -117,28 +117,28 @@
    "id": "alert_en_killed",
    "name": "Google Alert: journalist killed (EN)",
    "ok": true,
-   "items_fetched": 11,
+   "items_fetched": 3,
    "error": null
   },
   {
    "id": "alert_en_murdered",
    "name": "Google Alert: journalist murdered / reporter killed (EN)",
    "ok": true,
-   "items_fetched": 3,
+   "items_fetched": 0,
    "error": null
   },
   {
    "id": "alert_en_attacked",
    "name": "Google Alert: journalist attacked/assaulted (EN)",
    "ok": true,
-   "items_fetched": 3,
+   "items_fetched": 4,
    "error": null
   },
   {
    "id": "alert_en_threatened",
    "name": "Google Alert: journalist threatened/harassed (EN)",
    "ok": true,
-   "items_fetched": 15,
+   "items_fetched": 8,
    "error": null
   },
   {
@@ -159,35 +159,35 @@
    "id": "alert_en_press_freedom",
    "name": "Google Alert: press freedom attack (EN)",
    "ok": true,
-   "items_fetched": 12,
+   "items_fetched": 6,
    "error": null
   },
   {
    "id": "alert_en_censorship",
    "name": "Google Alert: journalist censored / media censorship (EN)",
    "ok": true,
-   "items_fetched": 5,
+   "items_fetched": 2,
    "error": null
   },
   {
    "id": "alert_en_legal",
    "name": "Google Alert: journalist legal harassment / SLAPP (EN)",
    "ok": true,
-   "items_fetched": 6,
+   "items_fetched": 3,
    "error": null
   },
   {
    "id": "alert_en_exile",
    "name": "Google Alert: journalist exiled (EN)",
    "ok": true,
-   "items_fetched": 7,
+   "items_fetched": 2,
    "error": null
   },
   {
    "id": "alert_es_asesinado",
    "name": "Google Alert: periodista asesinado/a (ES)",
    "ok": true,
-   "items_fetched": 11,
+   "items_fetched": 5,
    "error": null
   },
   {
@@ -222,35 +222,35 @@
    "id": "alert_es_desaparecido",
    "name": "Google Alert: periodista desaparecido (ES)",
    "ok": true,
-   "items_fetched": 5,
+   "items_fetched": 4,
    "error": null
   },
   {
    "id": "alert_es_censura",
    "name": "Google Alert: censura a periodistas (ES)",
    "ok": true,
-   "items_fetched": 10,
+   "items_fetched": 7,
    "error": null
   },
   {
    "id": "alert_es_demanda",
    "name": "Google Alert: demanda/persecución legal contra periodista (ES)",
    "ok": true,
-   "items_fetched": 18,
+   "items_fetched": 8,
    "error": null
   },
   {
    "id": "alert_es_exilio",
    "name": "Google Alert: periodista exiliado (ES)",
    "ok": true,
-   "items_fetched": 20,
+   "items_fetched": 14,
    "error": null
   },
   {
    "id": "alert_es_reportero",
    "name": "Google Alert: reportero/a agredido/a (ES, variante)",
    "ok": true,
-   "items_fetched": 0,
+   "items_fetched": 7,
    "error": null
   },
   {
@@ -319,9 +319,9 @@
   {
    "id": "pressforward",
    "name": "Press Forward",
-   "ok": false,
-   "items_fetched": 0,
-   "error": "HTTPSConnectionPool(host='www.pressforward.news', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pressforward.news', port=443) at 0x7fc8e4fb7c50>, 'Connection to www.pressforward.news timed out. (connect timeout=15)'))"
+   "ok": true,
+   "items_fetched": 10,
+   "error": null
   },
   {
    "id": "jsk_stanford",
